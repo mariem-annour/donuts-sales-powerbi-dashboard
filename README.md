@@ -16,12 +16,12 @@ An interactive **Dark Mode Power BI Dashboard** designed to analyze retail sales
 
 ## Tools & Technical Implementation
 - **Power BI Desktop:** Data modeling (Star Schema), interactive slicers, and custom dark-theme UI/UX design.
-- **Power Query:** Data cleaning, transformation, and dimension table structuring (`Fact_Sales`, `Dim_Store`, `Dim_Flavour`).
+- **Power Query:** Data cleaning, transformation, and dimension table structuring (`Fact_Sales`, `Dim_Store`, `Dim_Flavour`,`Dim_Payment`).
 - **DAX Measures:**
   ```dax
   Total Sales = SUM(Fact_Sales[Total Sales])
-  Total Orders = DISTINCTCOUNT(Fact_Sales[Order ID])
+  Total Orders = COUNTROWS(Fact_Sales)
   Total Units = SUM(Fact_Sales[Units Sold])
   Average Order Value = DIVIDE([Total Sales], [Total Orders], 0)
-  Average Price = AVERAGE(Fact_Sales[Unit Price])
+  Average Price = AVERAGE(Fact_Sales[Price per Unit ($)])
   Average Rating = AVERAGE(Fact_Sales[Customer Rating])
