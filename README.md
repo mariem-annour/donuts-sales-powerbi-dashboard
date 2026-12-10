@@ -19,9 +19,19 @@ An interactive **Dark Mode Power BI Dashboard** designed to analyze retail sales
 - **Power Query:** Data cleaning, transformation, and dimension table structuring (`Fact_Sales`, `Dim_Store`, `Dim_Flavour`,`Dim_Payment`).
 - **DAX Measures:**
   ```dax
+
+  
   Total Sales = SUM(Fact_Sales[Total Sales])
   Total Orders = COUNTROWS(Fact_Sales)
   Total Units = SUM(Fact_Sales[Units Sold])
   Average Order Value = DIVIDE([Total Sales], [Total Orders], 0)
   Average Price = AVERAGE(Fact_Sales[Price per Unit ($)])
   Average Rating = AVERAGE(Fact_Sales[Customer Rating])
+
+
+-----
+
+## Repository Structure
+- `projet donuts power bi.pbix` — Interactive Power BI report file.
+- `images.pdf` — Static PDF export of the dashboard.
+- `dashboard.png` — Main dashboard preview image.
