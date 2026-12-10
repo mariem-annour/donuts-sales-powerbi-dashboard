@@ -29,6 +29,17 @@ An interactive **Dark Mode Power BI Dashboard** designed to analyze retail sales
   Average Rating = AVERAGE(Fact_Sales[Customer Rating])
 
 
+---
+
+##  Key Business Insights & Recommendations
+1. **Peak Shift Optimization:** Morning shift generates the highest revenue ($21.0K / 35%), followed closely by Afternoon ($20.1K). Introducing evening bundle offers can boost Evening sales ($18.9K) and minimize end-of-day waste.
+2. **Store Performance vs. Customer Satisfaction:** **Miami** ($13.08K) and **New York** ($12.57K) lead in revenue but show slightly lower ratings (3.9) compared to **Los Angeles**, **Chicago**, and **Boston** (4.0), highlighting a need for peak-hour staffing optimization in high-volume branches.
+3. **Low Price Sensitivity:** Scatter plot analysis confirms steady demand even for higher-priced flavors ($2.35–$2.40), indicating strong pricing power and opportunities to bundle lower-selling flavors (e.g., *Boston Kreme*) with top sellers (*Vanilla Frosted*, *Jelly*).
+4. **Digital Payment Dominance:** Combined digital transactions (**Mobile Payment** 34% + **Credit Card** 30.2%) account for **64.2%** of orders, emphasizing the need for fast POS checkout lanes.
+
+---
+
+
 -----
 
 ## Repository Structure
